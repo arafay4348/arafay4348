@@ -82,7 +82,7 @@ A Python surveillance tool that detects **violence and weapons** from a live web
 
 ```text
 Web Scraping  ──►  Data Science  ──►  Machine Learning  ──►  Deep Learning  ──►  Streamlit / Gradio Apps
-    ✅                 ✅                  🔄 in progress           ⏭️ next              ⏭️ then
+    ✅                 ✅                   ✅           🔄 in progress              ⏭️ then
 ```
 
 ---
